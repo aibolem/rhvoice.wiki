@@ -1,5 +1,5 @@
-Welcome to the rhvoice wiki!
-
+[Welcome to the rhvoice wiki!
+](https://github.com/aibolem/rhvoice/wiki/Home)
 
 
 
