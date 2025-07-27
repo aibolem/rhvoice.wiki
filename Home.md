@@ -7,7 +7,7 @@ https://github.com/aibolem/rhvoice/releases/tag/1.8.0
 
 https://louderpages.org/kiko#sapi
 
-
+https://github.com/RHVoice/RHVoice/discussions/
 
 # RHVoice
 
