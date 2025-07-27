@@ -1,6 +1,10 @@
 [Welcome to the rhvoice wiki!
 ](https://github.com/aibolem/rhvoice/wiki/Home)
 
+georgian & macedonian voices:
+
+https://github.com/aibolem/rhvoice/releases/tag/1.8.0
+
 https://louderpages.org/kiko#sapi
 
 
