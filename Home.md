@@ -9,6 +9,11 @@ https://louderpages.org/kiko#sapi
 
 https://github.com/RHVoice/RHVoice/discussions/
 
+https://github.com/aibolem/RHVoice/blob/master/doc/en/Binaries.md#sapi-5
+
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/9b20400b-18a8-4f34-a3c3-c6d6f94c9cd0" />
+
+
 # RHVoice
 
 RHVoice is a free and open-source speech synthesizer.
