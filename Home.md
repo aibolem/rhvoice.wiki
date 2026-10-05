@@ -1,5 +1,6 @@
-[Welcome to the rhvoice wiki!
-](https://github.com/aibolem/rhvoice/wiki/Home)
+[Welcome to the rhvoice wiki!](https://github.com/aibolem/rhvoice/wiki/Home)
+
+other voices: https://mytts.forum2x2.ru/f10-Русские-голоса
 
 georgian & macedonian voices:
 
