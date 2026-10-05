@@ -94,3 +94,8 @@ are available in three languages:
 
 * IRC channel: `#rhvoice` at [irc.libera.chat](ircs://irc.libera.chat:6697)
 * Matrix room: [#rhvoice:libera.chat](https://matrix.to/#/#rhvoice:libera.chat)
+
+___
+___
+
+# [NEXT NVDA ADD-ONs](https://nvda-addons.org/)
